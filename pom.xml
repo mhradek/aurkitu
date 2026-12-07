@@ -49,13 +49,13 @@
         <lombok.version>1.18.48</lombok.version>
         <classgraph.version>4.8.200</classgraph.version>
         <maven.plugin.annotations.version>3.16.0</maven.plugin.annotations.version>
-        <maven.version>3.10.1</maven.version>
+        <maven.version>3.10.2</maven.version>
         <jacoco.version>0.8.16</jacoco.version>
         <surefire.version>3.6.1</surefire.version>
         <compiler.version>3.16.0</compiler.version>
         <invoker.plugin.version>3.10.1</invoker.plugin.version>
         <enforcer.version>3.7.0</enforcer.version>
-        <japicmp.version>0.27.0</japicmp.version>
+        <japicmp.version>0.28.0</japicmp.version>
         <spotbugs.plugin.version>4.10.5.0</spotbugs.plugin.version>
         <findsecbugs.version>1.14.0</findsecbugs.version>
         <!-- Released version the annotations' API is compared with (japicmp). Raise it after each release. -->
